@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaguar - Rey del Huila</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f9f9f9;
+      color: #222;
+      line-height: 1.9;
+      font-size: 20px;
+    }
+
+    header {
+      background: url('Jaguar.jpg') no-repeat center center/cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 5rem;
+      background: rgba(0, 0, 0, 0.65);
+      padding: 40px 60px;
+      border-radius: 12px;
+      text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.85);
+    }
+
+    nav {
+      background-color: #1a1a1a;
+      padding: 18px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: #f0f0f0;
+      text-decoration: none;
+      margin: 0 30px;
+      font-weight: bold;
+      font-size: 20px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #f9a825;
+    }
+
+    section {
+      padding: 70px 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #f9a825;
+      margin-bottom: 25px;
+      font-size: 2.6rem;
+    }
+
+    .highlight {
+      color: #f9a825;
+      font-weight: bold;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 30px;
+    }
+
+    ul li {
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 35px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+      width: 320px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.07);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card p {
+      padding: 18px;
+      color: #333;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    #sound-button {
+      background-color: #f9a825;
+      color: #000;
+      border: none;
+      padding: 20px 40px;
+      font-size: 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-top: 45px;
+      transition: background-color 0.3s;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    #sound-button:hover {
+      background-color: #ffd600;
+    }
+
+    footer {
+      background-color: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 30px;
+      margin-top: 70px;
+      font-size: 18px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 3.2rem;
+        padding: 25px 30px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 12px 15px;
+        font-size: 18px;
+      }
+
+      .card-container {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      section {
+        padding: 50px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>El Jaguar: Guardián del Huila</h1>
+  </header>
+
+  <nav>
+    <a href="#taxonomia">Taxonomía</a>
+    <a href="#caracteristicas">Características</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#ecologica">Importancia</a>
+    <a href="#amenazas">Amenazas</a>
+    <a href="#curiosidades">Curiosidades</a>
+  </nav>
+
+  <section id="taxonomia">
+    <h2>Taxonomía</h2>
+    <p>El jaguar es un animal fascinante perteneciente al reino Animalia. Aquí te presentamos su clasificación científica completa:</p>
+    <ul>
+      <li><span class="highlight">Reino:</span> Animalia</li>
+      <li><span class="highlight">Filo:</span> Chordata</li>
+      <li><span class="highlight">Clase:</span> Mammalia</li>
+      <li><span class="highlight">Orden:</span> Carnivora</li>
+      <li><span class="highlight">Familia:</span> Felidae</li>
+      <li><span class="highlight">Género:</span> Panthera</li>
+      <li><span class="highlight">Especie:</span> Panthera onca</li>
+    </ul>
+    <p>El jaguar es el único felino del género <em>Panthera</em> que habita en América, y está estrechamente relacionado con otros grandes felinos como el león y el tigre.</p>
+  </section>
+
+  <section id="caracteristicas">
+    <h2>Características</h2>
+    <p>El jaguar es el felino más grande de América y el tercero a nivel mundial, con un cuerpo robusto y musculoso que le permite ser un cazador eficaz. Su pelaje dorado con manchas negras en forma de rosetas lo distingue y ayuda a camuflarse en la selva.</p>
+    <p>Este poderoso depredador puede alcanzar entre 60 y 120 kilogramos y medir hasta 2.5 metros, incluyendo la cola. Además, es un excelente nadador, capaz de atravesar ríos y pantanos en busca de presas.</p>
+    <p>El jaguar tiene una mordida excepcionalmente fuerte, capaz de perforar caparazones de tortugas y cráneos, lo que lo convierte en un cazador versátil y adaptado a diversos ambientes.</p>
+
+    <div class="card-container">
+      <div class="card">
+        <img src="jaguar-selva.jpg" alt="Jaguar en la selva" />
+        <p>Jaguar en su hábitat natural: sigiloso y poderoso, camuflado entre la vegetación.</p>
+      </div>
+      <div class="card">
+        <img src="jaguar-observando.jpg" alt="Jaguar observando" />
+        <p>Su mirada intensa refleja la fuerza y determinación de un depredador en la cima de la cadena alimenticia.</p>
+      </div>
+      <div class="card">
+        <img src="jaguar-descansando.jpg" alt="Jaguar descansando" />
+        <p>Aunque es un cazador formidable, el jaguar también sabe descansar y conservar energía para sus cacerías nocturnas.</p>
+      </div>
+    </div>
+
+    <button id="sound-button">🔊 Escuchar rugido del jaguar</button>
+    <audio id="jaguar-audio" src="Rugido.mp3"></audio>
+  </section>
+
+  <section id="ubicacion">
+    <h2>¿Dónde se encuentra en el Huila?</h2>
+    <p>En el departamento del <span class="highlight">Huila</span>, el jaguar habita en ecosistemas variados, incluyendo bosques secos tropicales y selvas húmedas, los cuales le ofrecen abundante alimento y refugio natural.</p>
+    <p>Su presencia ha sido confirmada en zonas protegidas como el <span class="highlight">Parque Natural Regional Corredor Biológico Guácharos - Puracé</span>, un área vital para la conservación de la biodiversidad regional.</p>
+    <p>Además, el jaguar se desplaza a través de corredores biológicos que conectan distintas regiones, facilitando la reproducción y el mantenimiento genético de la especie.</p>
+  </section>
+
+  <section id="ecologica">
+    <h2>Importancia ecológica</h2>
+    <p>El jaguar es una especie clave para el equilibrio de los ecosistemas donde habita. Al ser un depredador tope, regula las poblaciones de otras especies, evitando la sobrepoblación y el desgaste del ambiente.</p>
+    <p>Su presencia indica un ecosistema saludable y funcional, por lo que su conservación beneficia a muchas otras especies, tanto animales como vegetales.</p>
+  </section>
+
+  <section id="amenazas">
+    <h2>Amenazas actuales</h2>
+    <ul>
+      <li><span class="highlight">Pérdida de hábitat:</span> La deforestación para la agricultura, ganadería y urbanización reduce las áreas naturales donde vive el jaguar.</li>
+      <li><span class="highlight">Caza ilegal:</span> A pesar de estar protegido por leyes, el jaguar es cazado por su piel o por miedo a ataques a ganado.</li>
+      <li><span class="highlight">Conflicto humano:</span> La expansión humana provoca conflictos directos con la fauna, poniendo en riesgo la supervivencia del jaguar.</li>
+      <li><span class="highlight">Cambio climático:</span> Alteraciones en el clima afectan los ecosistemas y la disponibilidad de presas.</li>
+    </ul>
+  </section>
+
+  <section id="curiosidades">
+    <h2>Curiosidades</h2>
+    <ul>
+      <li>El jaguar tiene la mordida más fuerte de todos los felinos, capaz de aplastar incluso caparazones de tortugas.</li>
+      <li>Su nombre proviene del guaraní <em>yaguareté</em>, que significa "la verdadera bestia".</li>
+      <li>Es uno de los pocos grandes felinos que disfruta nadar y cazar en el agua.</li>
+      <li>Puede recorrer grandes distancias para buscar pareja o territorio.</li>
+      <li>Se comunica mediante sonidos como rugidos, grunidos y jadeos.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Hecho por Alejandro Mosquera García de 1002 bby.</p>
+  </footer>
+
+  <script>
+    const soundButton = document.getElementById('sound-button');
+    const audio = document.getElementById('jaguar-audio');
+
+    soundButton.addEventListener('click', () => {
+      audio.play();
+    });
+  </script>
+
+</body>
+</html>
